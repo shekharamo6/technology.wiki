@@ -18,7 +18,7 @@
 </li>
 <li><strong>Emerging Trends and Opportunities</strong>: Highlights growth drivers, constraints, market trends, and high-growth areas, assisting companies in identifying future business opportunities.</li>
 </ul>
-<p><strong>Buy Full Report (Exclusive Insights with In-Depth Data Supplement):&nbsp;<a>https://straitsresearch.com/buy-now/electronic-filters-market</a></strong></p>
+<p><strong>Buy Full Report (Exclusive Insights with In-Depth Data Supplement): <a href="https://straitsresearch.com/buy-now/electronic-filters-market">https://straitsresearch.com/buy-now/electronic-filters-market</a></strong></p>
 <h2>Top Players in the Electronic Filters Market</h2>
 <p>The report highlights leading companies, including&nbsp;</p>
 <ol>
